@@ -1,3 +1,5 @@
+ A calculator for doing basic mathematical operation as additon,subtraction,division, multiplication.
+     
      #include <stdio.h>
       int main()
       {
